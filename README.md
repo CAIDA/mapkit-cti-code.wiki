@@ -21,8 +21,8 @@ CAIDA AS-relationships (v1) file
 Netacuity geolocation license
 
 ## Scripts and instructions
-<country> refers to the ISO-2 letter country code (e.g., 'VE' for Venezuela)
-<snapshot> refers to the BGP snapshot's month, e.g., 20190101
+"<country>" refers to the ISO-2 letter country code (e.g., 'VE' for Venezuela)
+"<snapshot>" refers to the BGP snapshot's month, e.g., 20190101
 
 ### Pre-processing
 -- Netacuity/MaxMind Prefix-to-country and ASN-to-country mappings (Alistair)
