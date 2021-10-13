@@ -7,7 +7,9 @@ Contributors: Esteban Carisimo, Vishwesh Rege, Alistair King, Shuai Hao, Bradley
 2.7.15+
 ### Packages to install 
 *** pip install py-radix 
-*** pip install json_lines 
+
+*** pip install json_lines
+ 
 *** pip install numpy
 
 ### Virtual environment (recommended):
