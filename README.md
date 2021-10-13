@@ -1,5 +1,6 @@
 # Welcome to the mapkit-cti-code wiki!
 Main developer and researcher: Alexander Gamero-Garrido (@gamero)
+
 Contributors: Esteban Carisimo, Vishwesh Rege, Alistair King, Shuai Hao, Bradley Huffaker, Amogh Dhamdhere, Alex C. Snoeren and Alberto Dainotti
 
 ## Python version and packages:
