@@ -25,9 +25,9 @@ Netacuity geolocation license
 "snapshot" refers to the BGP snapshot's month, e.g., 20190101
 
 ### Pre-processing
--- Netacuity/MaxMind Prefix-to-country and ASN-to-country mappings (Alistair)
--- Delegation files Prefix-to-country and ASN-to-country mappings (Vishwesh)
--- AS Nationality assignments (Esteban)
+-- Netacuity/MaxMind Prefix-to-country and ASN-to-country mappings 
+-- Delegation files Prefix-to-country and ASN-to-country mappings 
+-- AS Nationality assignments 
 
 Delegation files:
 
@@ -42,8 +42,10 @@ Geolocation files:
 gunzip pfxgeo/pfx-to-country.2020-07-01.gz
 
 Single Country BGP AS-Path Files:
-python save_paths_to_file_single_country.py <country> False False snapshot > logs/transit/<country>.savepaths.snapshot.txt 2>&1
+python save_paths_to_file_single_country.py country False False snapshot > logs/transit/country.savepaths.snapshot.txt 2>&1
 
 ## CTI
-python overtime_standalone_cti.py <country> False False <snapshot> > logs/transit/<country>.<snapshot>.txt 2>&1
-python overtime_aspath_asrank.py <country> False False <snapshot> > logs/transit/<country>.<snapshot>.txt 2>&1
+Produces the Country-Level Transit Influence metric
+
+python overtime_standalone_cti.py country False False snapshot > logs/transit/country.snapshot.txt 2>&1
+python overtime_aspath_asrank.py country False False snapshot > logs/transit/country.snapshot.txt 2>&1
