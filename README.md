@@ -1,5 +1,5 @@
 # Welcome to the mapkit-cti-code wiki!
-Main developer and researcher: Alexander Gamero-Garrido (@gamero)
+Main developer and researcher: Alexander Gamero-Garrido (GitHub:@gamero email:gamero@alum.mit.edu)
 
 Contributors: Esteban Carisimo, Vishwesh Rege, Alistair King, Shuai Hao, Bradley Huffaker, Amogh Dhamdhere, Alex C. Snoeren and Alberto Dainotti
 
@@ -29,7 +29,9 @@ Netacuity geolocation license
 
 ### Pre-processing
 -- Netacuity/MaxMind Prefix-to-country and ASN-to-country mappings 
+
 -- Delegation files Prefix-to-country and ASN-to-country mappings 
+
 -- AS Nationality assignments 
 
 Delegation files:
