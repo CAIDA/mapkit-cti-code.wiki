@@ -20,7 +20,9 @@ source bin/activate
 
 ## Data inputs
 CAIDA all-paths file
+
 CAIDA AS-relationships (v1) file
+
 Netacuity geolocation license
 
 ## Scripts and instructions
