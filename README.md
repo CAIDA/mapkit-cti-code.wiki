@@ -21,8 +21,6 @@ CAIDA AS-relationships (v1) file
 Netacuity geolocation license
 
 ## Scripts and instructions
-"country" refers to the ISO-2 letter country code (e.g., 'VE' for Venezuela)
-"snapshot" refers to the BGP snapshot's month, e.g., 20190101
 
 ### Pre-processing
 -- Netacuity/MaxMind Prefix-to-country and ASN-to-country mappings 
@@ -47,5 +45,10 @@ python save_paths_to_file_single_country.py country False False snapshot > logs/
 ## CTI
 Produces the Country-Level Transit Influence metric
 
+"country" refers to the ISO-2 letter country code (e.g., 'VE' for Venezuela)
+
+"snapshot" refers to the BGP snapshot's month, e.g., 20190101
+
 python overtime_standalone_cti.py country False False snapshot > logs/transit/country.snapshot.txt 2>&1
+
 python overtime_aspath_asrank.py country False False snapshot > logs/transit/country.snapshot.txt 2>&1
