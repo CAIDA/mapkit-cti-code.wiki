@@ -3,6 +3,8 @@ Main developer and researcher: Alexander Gamero-Garrido (GitHub:@gamero email:ga
 
 Contributors: Esteban Carisimo, Vishwesh Rege, Alistair King, Shuai Hao, Bradley Huffaker, Amogh Dhamdhere, Alex C. Snoeren and Alberto Dainotti
 
+Note: This repository will be updated to its final version by Feb. 1st, 2022.
+
 ## Python version and packages:
 ### Python Version 
 2.7.15+
