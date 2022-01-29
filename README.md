@@ -25,7 +25,9 @@ CAIDA all-paths file
 
 CAIDA AS-relationships (serial 1) file
 
-Netacuity geolocation license
+https://www.caida.org/data/as-relationships/ has both files
+
+Netacuity geolocation license (or, alternatively, produce CTI using MaxMind free instead, CTI-MaxMind directory)
 
 ## Scripts and instructions
 
