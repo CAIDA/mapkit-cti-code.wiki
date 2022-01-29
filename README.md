@@ -23,7 +23,7 @@ source bin/activate
 ## Data inputs
 CAIDA all-paths file
 
-CAIDA AS-relationships (v1) file
+CAIDA AS-relationships (serial 1) file
 
 Netacuity geolocation license
 
@@ -46,6 +46,7 @@ python bd_snapshot.py 20190701
 
 Geolocation files:
 ./as-to-geo.py -p netacq-edge -o ./pfxgeo -m http://data.caida.org/datasets/routing/routeviews-prefix2as/2020/01/routeviews-rv2-20200101-1200.pfx2as.gz
+
 gunzip pfxgeo/pfx-to-country.2020-07-01.gz
 
 Single Country BGP AS-Path Files:
