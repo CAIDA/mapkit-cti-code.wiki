@@ -25,7 +25,7 @@ CAIDA all-paths file
 
 CAIDA AS-relationships (serial 1) file
 
-https://www.caida.org/data/as-relationships/ has both files
+https://www.caida.org/data/as-relationships/ has both of the above files
 
 Netacuity geolocation license (or, alternatively, produce CTI using MaxMind free instead, CTI-MaxMind directory)
 
@@ -47,9 +47,9 @@ python generate_bd.py -f dd_and_bd/20190701_dd.txt -b /data/routing/routeviews-p
 python bd_snapshot.py 20190701
 
 Geolocation files:
-./as-to-geo.py -p netacq-edge -o ./pfxgeo -m http://data.caida.org/datasets/routing/routeviews-prefix2as/2020/01/routeviews-rv2-20200101-1200.pfx2as.gz
+./as-to-geo.py -p netacq-edge -o ./pfxgeo -m http://data.caida.org/datasets/routing/routeviews-prefix2as/2020/01/routeviews-rv2-20200101-1200.pfx2as.gz; gunzip pfxgeo/pfx-to-country.2020-07-01.gz
 
-gunzip pfxgeo/pfx-to-country.2020-07-01.gz
+*OR ./as-to-geo.py -p maxmind -o ./pfxgeo -m http://data.caida.org/datasets/routing/routeviews-prefix2as/2020/01/routeviews-rv2-20200101-1200.pfx2as.gz; gunzip pfxgeo/pfx-to-country.2020-07-01.maxmind.gz*
 
 Single Country BGP AS-Path Files:
 python save_paths_to_file_single_country.py country False False snapshot > logs/transit/country.savepaths.snapshot.txt 2>&1
