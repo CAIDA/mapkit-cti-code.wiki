@@ -42,8 +42,11 @@ Delegation files:
 
 Delegation Altogether, for 20190701:
 python download_delegation_files.py 2019 07
+
 python generate_dd.py -f dd_and_bd/delegated-combined-extended-20190701 | sort -t "|" -k1,1 -k2,2n > dd_and_bd/20190701_dd.txt
+
 python generate_bd.py -f dd_and_bd/20190701_dd.txt -b /data/routing/routeviews-prefix2as/2019/07/routeviews-rv2-20190701-1200.pfx2as.gz > /project/mapkit/agamerog/country_asn_analysis/dd_and_bd/20190701_bd.txt
+
 python bd_snapshot.py 20190701
 
 Geolocation files:
